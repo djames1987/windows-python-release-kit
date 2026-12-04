@@ -5,6 +5,7 @@
 - [ ] Record OS, architecture and exact `py -3.12 --version` output.
 - [ ] Run tests from a clean source extraction; retain complete output.
 - [ ] Build twice; compare outer ZIP SHA-256. Repeat on your target Windows host.
+- [ ] Run `py -3.12 scripts/verify_release.py <distribution-zip>` (replace the placeholder with the actual path). If you have an independently trusted archive digest, add `--expect <digest>`.
 - [ ] Confirm archive inventory contains no secrets, private files or caches.
 - [ ] Recheck licensing for everything added; include required notices.
 

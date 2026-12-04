@@ -91,6 +91,8 @@ class ReleaseTests(unittest.TestCase):
                 names = bundle.namelist()
                 self.assertIn("windows-release-kit/dist/releasecheck-0.2.7-windows-python.zip", names)
                 self.assertIn("windows-release-kit/dist/releasecheck-0.2.7-windows-python.zip.sha256", names)
+                self.assertIn("windows-release-kit/scripts/verify_release.py", names)
+                self.assertIn("windows-release-kit/tests/test_verify_release.py", names)
                 self.assertFalse(any("0.1.0" in name for name in names))
                 self.assertFalse(any("private-notes" in name for name in names))
 

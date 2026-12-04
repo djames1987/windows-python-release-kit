@@ -38,6 +38,22 @@ To package the entire source kit plus example distribution, run
 `py -3.12 scripts/package_source.py`. It includes only an explicit set of project
 files, not arbitrary workspace contents.
 
+## Verify a built release before sharing it
+
+From the source kit, check the distribution ZIP without extracting or running it:
+
+```powershell
+py -3.12 scripts/verify_release.py dist/releasecheck-0.1.0-windows-python.zip
+```
+
+The verifier checks the exact expected filenames and each member's SHA-256
+against the ZIP's internal manifest. Add `--expect` followed by the 64-character
+archive digest from an independently trusted source to also verify the whole
+ZIP against that digest. Without it, the check establishes internal consistency
+only: someone could replace both the contents and the manifest. This is not a
+signature, safety scan, or proof of publisher identity. Exit codes: 0 verified,
+1 verification failed, 2 invalid arguments or unreadable file.
+
 ## A second worked example
 
 Follow `docs/WORKED_ADAPTATION.md` to build TextStats, a UTF-8 line/word counter.
