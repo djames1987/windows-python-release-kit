@@ -40,6 +40,12 @@ files, not arbitrary workspace contents.
 
 ## Verify a built release before sharing it
 
+Before launching the verifier on Windows, run `py -0p` to list the installed
+interpreters and their paths. It lists rather than starts an interpreter.
+If Python 3.12 is not listed, stop: the versioned launch below can trigger a
+runtime installation on some Windows setups.
+[Python launcher reference](https://docs.python.org/3/using/windows.html#listing-runtimes)
+
 From the source kit, check the distribution ZIP without extracting or running it:
 
 ```powershell
