@@ -13,6 +13,7 @@ def main():
         "app/__main__.py", "app/checksum.py", "tests/test_release.py",
         "scripts/build.py", "scripts/build.ps1", "scripts/test.ps1",
         "scripts/releasecheck.cmd", "scripts/package_source.py",
+        "scripts/verify_release.py", "tests/test_verify_release.py",
         "docs/END_USER.txt", "docs/RELEASE_CHECKLIST.md", "docs/VALIDATION.md",
         "examples/hello.txt", "examples/textstats.txt",
         "adaptations/textstats/__main__.py", "adaptations/textstats/textstats.py",

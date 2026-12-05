@@ -46,6 +46,18 @@ software behavior. These are reported local-debugger results, not Windows
 executions performed inside this Linux build task. Documentation edits change
 archive bytes: do not identify a later rebuilt archive by the tested hash above.
 
+## Windows evidence for the offline ZIP verifier
+
+On 2026-12-04, **22 tests passed** on Draco with Python 3.12.10,
+both from the source tree and from a clean extraction of the source-kit ZIP.
+The tested code revision was `001189e7740731cda7f0570bd82d3426a134aa93`
+([pull request and validation notes](https://github.com/djames1987/windows-python-release-kit/pull/1)).
+An independently computed PowerShell SHA-256 matched the built **distribution**
+ZIP when passed to the verifier. This run is separate from the two October
+archives above; this record does not identify a December **source-kit** archive
+by digest. A source kit rebuilt after documentation changes is a different
+artifact.
+
 ## Added worked adaptation
 
 TextStats and its guide are covered by five additional Linux subprocess tests:
